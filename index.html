@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SITE BRASMODS</title>
+  <style>
+    /* ===== RESET ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      background: linear-gradient(135deg, #0077ff, #00c6ff);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 4px solid white;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      background: #222;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00c6ff;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #0077ff;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      border-bottom: 2px solid #0077ff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* ===== PROJETOS / CARDS ===== */
+    .projetos, .membros, .mods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    /* ===== CONTATO ===== */
+    .contato {
+      background: #0077ff;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 10px;
+    }
+
+    .contato p {
+      margin: 10px 0;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* ===== RESPONSIVIDADE ===== */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      nav a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://yt3.googleusercontent.com/IZ_xO4twq45EddcC3KlVow8LIL_ZnwsNk9vK9zlAhJGJvRi6XhSn6XJlJ_dvLdfDC-31Bavs=s160-c-k-c0x00ffffff-no-rj">
+    <h1>Felipe</h1>
+    <p>Criador de mods de brasfoot</p>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#membros">Membros</a>
+    <a href="#mods">Meus Mods</a>
+    <a href="#canal">Canal</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Olá! Sou o Felipe do canal dos brasfooteiros, faço mods de brasfoot atualizados.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projetos">
+      <div class="card">
+        <h3>Projeto 1</h3>
+        <p>Criar mais patchs e mods de brasfoot</p>
+      </div>
+      <div class="card">
+        <h3>Projeto 2</h3>
+        <p>Criar patchs para outros tipos de jogos de futebol estilo brasfoot</p>
+      </div>
+      <div class="card">
+        <h3>Projeto 3</h3>
+        <p>E o mais difícil mas o que é um dos meus sonhos, é criar o meu próprio jogo estilo brasfoot</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="membros">
+    <h2>Membros do Projeto</h2>
+    <div class="membros">
+      <div class="card">
+        <h3>Felipe</h3>
+        <p>Criador e designer dos mods e patchs.</p>
+      </div>
+      <div class="card">
+        <h3>Gabriel Alvarez</h3>
+        <p>Ajuda nos designes dos mods e ajuda na atualizações das patchs.</p>
+      </div>
+      <div class="card">
+        <h3>FelipeGamer002</h3>
+        <p>Colabora e mostra as ideias dos mods e ajuda no desinvolvimento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="mods">
+    <h2>Meus Mods</h2>
+    <div class="mods">
+      <div class="card">
+        <img src="mod1.jpg" alt="Mod 1">
+        <h3>Mod basico Brasfoot 2025 setembro</h3>
+        <p>mod.</p>
+        <a href=https://www.mediafire.com/file/yyryioubc46dk1b/com.bfmodn.v25_BF+Mod+v25.apk/file target="_blank">Baixar</a>
+      </div>
+      <div class="card">
+        <img src="mod2.jpg" alt="Mod 2">
+        <h3>Mod 2</h3>
+        <p>Descrição do mod 2.</p>
+        <a href="link-mod2.zip" target="_blank">Baixar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="canal">
+    <h2>Meu Canal</h2>
+    <p>Confira meu canal no YouTube clicando no link abaixo:</p>
+    <a href="https://www.youtube.com/@Canaldosbrasfooteiros" target="_blank">Ir para o canal</a>
+  </section>
+
+  <section id="contato">
+    <div class="contato">
+      <h2>Contato</h2>
+      <p>Email: por enquanto nenhum</p>
+      <p>Telefone: +55 (17) 99624-5843</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 - com todos os direitos reservados de Felipe</p>
+  </footer>
+</body>
+</html>
